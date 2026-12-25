@@ -1,0 +1,620 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "cards": [
+    {
+      "id": "0-209/187-SAR",
+      "s": 0,
+      "num": "209/187",
+      "name": "쥬피썬더 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-210/187-SAR",
+      "s": 0,
+      "num": "210/187",
+      "name": "무쇠손 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-211/187-SAR",
+      "s": 0,
+      "num": "211/187",
+      "name": "에브이 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-212/187-SAR",
+      "s": 0,
+      "num": "212/187",
+      "name": "님피아 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-213/187-SAR",
+      "s": 0,
+      "num": "213/187",
+      "name": "무쇠무인 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-214/187-SAR",
+      "s": 0,
+      "num": "214/187",
+      "name": "무쇠감투 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-215/187-SAR",
+      "s": 0,
+      "num": "215/187",
+      "name": "모래털가죽 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-216/187-SAR",
+      "s": 0,
+      "num": "216/187",
+      "name": "오거폰 주춧돌의 가면 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-217/187-SAR",
+      "s": 0,
+      "num": "217/187",
+      "name": "블래키 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "0-218/187-SAR",
+      "s": 0,
+      "num": "218/187",
+      "name": "고동치는달 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "SV8a",
+      "img": ""
+    },
+    {
+      "id": "2-OP06-119-망가 SEC-SP",
+      "s": 2,
+      "num": "OP06-119",
+      "name": "상디",
+      "v": "망가 SEC-SP",
+      "lang": "일본판",
+      "game": 1,
+      "set": "PRB-02",
+      "img": ""
+    },
+    {
+      "id": "9-OGN-309*/298-서명판",
+      "s": 9,
+      "num": "OGN-309*/298",
+      "name": "현상금 사냥꾼",
+      "v": "서명판",
+      "lang": "한국판",
+      "game": 2,
+      "set": "OGN",
+      "img": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/game_data_live/b326ad154b44fff5fc4b95ed0945fa3e738e5663-1488x2079.png"
+    },
+    {
+      "id": "17-OP14-120-SEC/P 패러렐 K Akagishi",
+      "s": 17,
+      "num": "OP14-120",
+      "name": "クロコダイル",
+      "v": "SEC/P 패러렐 K Akagishi",
+      "lang": "일본판",
+      "game": 1,
+      "set": "OP-14",
+      "img": ""
+    },
+    {
+      "id": "5-088/063-SAR",
+      "s": 5,
+      "num": "088/063",
+      "name": "메가루카리오 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M1L",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M1L/M1L_088.webp?w=512"
+    },
+    {
+      "id": "6-110/080-SAR",
+      "s": 6,
+      "num": "110/080",
+      "name": "메가리자몽X ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M2",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M2/M2_110.webp?w=512"
+    },
+    {
+      "id": "7-048/103-RR",
+      "s": 7,
+      "num": "048/103",
+      "name": "피카츄 ex",
+      "v": "RR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_048.webp?w=512"
+    },
+    {
+      "id": "7-076/103-RR",
+      "s": 7,
+      "num": "076/103",
+      "name": "팬텀 ex",
+      "v": "RR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_076.webp?w=512"
+    },
+    {
+      "id": "7-125/103-SAR",
+      "s": 7,
+      "num": "125/103",
+      "name": "개굴닌자 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_125.webp?w=512&v=1795571646"
+    },
+    {
+      "id": "7-126/103-SAR",
+      "s": 7,
+      "num": "126/103",
+      "name": "피카츄 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_126.webp?w=512&v=1795571647"
+    },
+    {
+      "id": "7-127/103-SAR",
+      "s": 7,
+      "num": "127/103",
+      "name": "피카츄 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_127.webp?w=512&v=1795571648"
+    },
+    {
+      "id": "7-134/103-FUR",
+      "s": 7,
+      "num": "134/103",
+      "name": "뮤츠 ex",
+      "v": "FUR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M6a",
+      "img": "https://pokemoncard.co.kr/public-assets/home/data/cards.image_www/data/wmimages/MEGA/M6a/M6a_134.webp?w=512&v=1795571653"
+    },
+    {
+      "id": "24-240/193-SAR",
+      "s": 24,
+      "num": "240/193",
+      "name": "メガゲンガーex",
+      "v": "SAR",
+      "lang": "일본판",
+      "game": 0,
+      "set": "M2a",
+      "img": ""
+    },
+    {
+      "id": "42-240/193-SAR",
+      "s": 42,
+      "num": "240/193",
+      "name": "메가팬텀 ex",
+      "v": "SAR",
+      "lang": "한국판",
+      "game": 0,
+      "set": "M2a",
+      "img": ""
+    },
+    {
+      "id": "promo-0-173/SV-P",
+      "s": 106,
+      "num": "173/SV-P",
+      "name": "메타몽",
+      "v": "프로모 · Pokémon Town 2025 프로모",
+      "lang": "한국판",
+      "game": 0,
+      "set": "프로모",
+      "img": ""
+    },
+    {
+      "id": "24-230/193-MA",
+      "s": 24,
+      "num": "230/193",
+      "name": "メガゲンガーex",
+      "v": "MA",
+      "lang": "일본판",
+      "game": 0,
+      "set": "M2a",
+      "img": "https://www.pokemon-card.com/assets/images/card_images/large/M2a/049990_P_MGENGAEX.jpg"
+    },
+    {
+      "id": "promo-1-192/SV-P",
+      "s": 107,
+      "num": "192/SV-P",
+      "name": "나옹",
+      "v": "프로모 · 스타트 덱 Generations 스페셜 배틀 세트",
+      "lang": "일본판",
+      "game": 0,
+      "set": "프로모",
+      "img": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047160_P_NIXYASU.jpg"
+    }
+  ],
+  "prices": [
+    {
+      "id": "0-217/187-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-24",
+      "tr": [
+        [
+          "2026-12-24",
+          100000
+        ],
+        [
+          "2026-12-22",
+          129000
+        ],
+        [
+          "2026-12-22",
+          90000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/959332",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "2-OP06-119-망가 SEC-SP",
+      "g": "PSA 10",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-16",
+          1440000
+        ],
+        [
+          "2026-12-14",
+          1400000
+        ],
+        [
+          "2026-12-11",
+          1550000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/911303",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "9-OGN-309*/298-서명판",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-22",
+      "tr": [
+        [
+          "2026-12-20",
+          160000
+        ],
+        [
+          "2026-12-19",
+          200000
+        ],
+        [
+          "2026-12-18",
+          150000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1102383",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "17-OP14-120-SEC/P 패러렐 K Akagishi",
+      "g": "PSA 10",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-11-15",
+          139000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/911699",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "5-088/063-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-18",
+          23000
+        ],
+        [
+          "2026-12-15",
+          40000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/802227",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "6-110/080-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-18",
+          138000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/901602",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-048/103-RR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-25",
+      "tr": [
+        [
+          "2026-10-23",
+          20000
+        ],
+        [
+          "2026-10-11",
+          30000
+        ],
+        [
+          "2026-10-07",
+          20000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1094153",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-076/103-RR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-25",
+      "tr": [
+        [
+          "2026-11-24",
+          20000
+        ],
+        [
+          "2026-11-23",
+          20000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1114176",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-125/103-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-25",
+      "tr": [
+        [
+          "2026-12-19",
+          20000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1120207",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-126/103-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-17",
+          22000
+        ],
+        [
+          "2026-12-17",
+          20000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1094178",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-127/103-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-17",
+          24000
+        ],
+        [
+          "2026-12-17",
+          30000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1094179",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "7-134/103-FUR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-25",
+      "tr": [
+        [
+          "2026-12-24",
+          25000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/1094180",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "24-240/193-SAR",
+      "g": "PSA 10",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-18",
+          344000
+        ],
+        [
+          "2026-12-17",
+          340000
+        ],
+        [
+          "2026-12-17",
+          350000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/754381",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "42-240/193-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-19",
+      "tr": [
+        [
+          "2026-12-17",
+          118000
+        ],
+        [
+          "2026-12-16",
+          114000
+        ],
+        [
+          "2026-12-14",
+          110000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/907016",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "promo-0-173/SV-P",
+      "g": "PSA 10",
+      "observed": "2026-12-22",
+      "tr": [
+        [
+          "2026-12-22",
+          214000
+        ],
+        [
+          "2026-12-22",
+          210000
+        ],
+        [
+          "2026-12-22",
+          210000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/508949",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "24-230/193-MA",
+      "g": "PSA 10",
+      "observed": "2026-12-22",
+      "tr": [
+        [
+          "2026-12-22",
+          53000
+        ],
+        [
+          "2026-12-22",
+          47000
+        ],
+        [
+          "2026-12-21",
+          45000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/754371",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "promo-1-192/SV-P",
+      "g": "PSA 10",
+      "observed": "2026-12-25",
+      "tr": [
+        [
+          "2026-12-17",
+          126000
+        ],
+        [
+          "2026-12-09",
+          130000
+        ],
+        [
+          "2026-12-03",
+          122000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/652269",
+      "unit": "KRW",
+      "kind": "single-completed"
+    }
+  ]
+}
