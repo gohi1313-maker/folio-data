@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 2,
   "cards": [
     {
       "id": "0-209/187-SAR",
@@ -287,6 +287,17 @@
       "game": 0,
       "set": "프로모",
       "img": "https://www.pokemon-card.com/assets/images/card_images/large/SV-P/047160_P_NIXYASU.jpg"
+    },
+    {
+      "id": "3-OP05-069-기본",
+      "s": 3,
+      "num": "OP05-069",
+      "name": "트라팔가 로",
+      "v": "기본",
+      "lang": "일본판",
+      "game": 1,
+      "set": "OP-05",
+      "img": ""
     }
   ],
   "prices": [
