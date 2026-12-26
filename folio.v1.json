@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 2,
+  "revision": 3,
   "cards": [
     {
       "id": "0-209/187-SAR",
@@ -304,8 +304,12 @@
     {
       "id": "0-217/187-SAR",
       "g": "KREAM Ungraded A",
-      "observed": "2026-12-24",
+      "observed": "2026-12-26",
       "tr": [
+        [
+          "2026-12-26",
+          122000
+        ],
         [
           "2026-12-24",
           100000
@@ -313,13 +317,27 @@
         [
           "2026-12-22",
           129000
-        ],
-        [
-          "2026-12-22",
-          90000
         ]
       ],
       "source": "https://kream.co.kr/products/959332",
+      "unit": "KRW",
+      "kind": "single-completed"
+    },
+    {
+      "id": "0-212/187-SAR",
+      "g": "KREAM Ungraded A",
+      "observed": "2026-12-26",
+      "tr": [
+        [
+          "2026-12-25",
+          37000
+        ],
+        [
+          "2026-12-24",
+          41000
+        ]
+      ],
+      "source": "https://kream.co.kr/products/803217",
       "unit": "KRW",
       "kind": "single-completed"
     },
